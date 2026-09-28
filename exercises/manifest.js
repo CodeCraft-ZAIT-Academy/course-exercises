@@ -1,6 +1,6 @@
 window.EXERCISE_SETTINGS = {
   solutionsEnabled: true,
-  unlockedCategories: []
+  unlockedCategories: ['Tables','Containers']
 };
 
 window.EXERCISES = [
